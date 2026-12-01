@@ -4,15 +4,16 @@
 
 ## 目标
 
-**两个项目模版**（一套页面全面适配，不拆 h5/web）：
+**三个项目模版**（一套页面全面适配，不拆 h5/web）：
 
 | 项目 | 目录 | 用途 |
 | --- | --- | --- |
+| **marketing** | `projects/marketing/` | **内容推广介绍页**（驾驶舱版式 + 浅/深主题；推广任何内容直接用） |
 | **promotion** | `projects/promotion/` | 纯净推广下载壳（示例文案可替换） |
 | **portal** | `projects/portal/` | 纯净大厅壳（示例文案可替换） |
 
 **模版 = 仓库本身**：用户 `git clone` 即可，不必再做 ZIP 分发。  
-`docs/` 只做介绍页（Pages），不要把营销文案写进 `projects/`。  
+`docs/` = 本仓 GitHub Pages 介绍（跟 marketing 同构能力）；**任意内容推广以 `projects/marketing/` 为真值**。  
 框架预留：`apps/*`（默认不装 Vue/React）。见 [`STRUCTURE.md`](./utils/standards/STRUCTURE.md)
 
 完整映射与设计步骤：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)

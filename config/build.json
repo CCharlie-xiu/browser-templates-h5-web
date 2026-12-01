@@ -1,7 +1,7 @@
 {
   "$comment": "打包与缓存戳配置；AI/发版只改这里的枚举，不在页面手写戳",
   "outDir": "dist",
-  "projects": ["promotion", "portal"],
+  "projects": ["marketing", "promotion", "portal"],
   "copy": ["shared", "config", "utils/runtime"],
   "stampMode": "query",
   "stamp": "time",

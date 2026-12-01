@@ -1,5 +1,9 @@
 # neverfogetlog
 
+2026-12-01 | config | [build] build.projects 含 marketing；npm run stamp:docs 原地打戳 docs/
+2026-12-01 | decision | [template] 内容推广统一走 projects/marketing；docs 仅本仓 Pages，与 marketing 同构能力
+2026-12-01 | change | [marketing] 新增 projects/marketing 内容推广模版：驾驶舱版式+浅/深主题；之后任意内容推广以此为真值
+2026-12-01 | change | [docs] icon 去白边（深色铺满画布）；docs 接入 stamp:docs；导航 brand-icon 去描边底
 2026-12-01 | change | [docs] icon 改参考 Brew/NoneToRun：深色底+3D 浏览器窗+双端剪影+青绿流光；替换全套 favicon/apple/192/512
 2026-12-01 | change | [docs] 新增品牌 icon：favicon/16/32/180/192/512 + webmanifest；导航 brand-icon 使用 icon-32
 2026-12-01 | change | [docs] docs/assets 新增 hero-dual-viewport、feature-ai-structure、feature-refactor-pack

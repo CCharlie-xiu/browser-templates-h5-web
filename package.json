@@ -13,6 +13,7 @@
     "log:query": "node utils/neverfogetlog/query.mjs",
     "log:append": "node utils/neverfogetlog/append.mjs",
     "build": "node scripts/build.mjs",
+    "stamp:docs": "node scripts/build.mjs --docs",
     "serve:dist": "PORT=5189 DIST=1 node scripts/serve.mjs",
     "prompt:style": "node scripts/gen-style-prompt.mjs"
   }

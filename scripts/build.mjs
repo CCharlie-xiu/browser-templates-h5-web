@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
  * 打包 → dist/；图片与 JS/CSS 引用统一打时间戳，避免缓存脏读；可选压缩 JS/CSS。
+ * Pages 介绍页：node scripts/build.mjs --docs（原地打戳 docs/，不压缩、不进 dist）
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -11,6 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cfg = JSON.parse(
   fs.readFileSync(path.join(root, "config/build.json"), "utf8")
 );
+const docsOnly = process.argv.includes("--docs");
 
 const outDir = path.join(root, cfg.outDir || "dist");
 const exts = new Set((cfg.extensions || []).map((e) => e.toLowerCase()));
@@ -77,8 +79,11 @@ function withStamp(url, stamp) {
 function stampHtml(html, stamp) {
   let out = html;
   out = out.replace(
-    /\b(src|href|poster)=["']([^"']+)["']/gi,
-    (full, attr, url) => `${attr}="${withStamp(url, stamp)}"`
+    /\b(src|href|poster|content)=["']([^"']+)["']/gi,
+    (full, attr, url) => {
+      if (attr.toLowerCase() === "content" && !isLocalAsset(url)) return full;
+      return `${attr}="${withStamp(url, stamp)}"`;
+    }
   );
   out = out.replace(/\bsrcset=["']([^"']+)["']/gi, (full, value) => {
     const next = value
@@ -93,6 +98,52 @@ function stampHtml(html, stamp) {
     return `srcset="${next}"`;
   });
   return out;
+}
+
+function stampManifest(raw, stamp) {
+  let data;
+  try {
+    data = JSON.parse(raw);
+  } catch {
+    return raw;
+  }
+  if (Array.isArray(data.icons)) {
+    data.icons = data.icons.map((icon) => {
+      if (!icon || typeof icon.src !== "string") return icon;
+      return { ...icon, src: withStamp(icon.src, stamp) };
+    });
+  }
+  return JSON.stringify(data, null, 2) + "\n";
+}
+
+function stampTree(targetDir, stamp, { writeMeta = true } = {}) {
+  for (const file of walk(targetDir)) {
+    const ext = path.extname(file).toLowerCase();
+    if (ext === ".html") {
+      const html = fs.readFileSync(file, "utf8");
+      fs.writeFileSync(file, stampHtml(html, stamp), "utf8");
+    } else if (ext === ".css") {
+      const css = fs.readFileSync(file, "utf8");
+      fs.writeFileSync(file, stampCss(css, stamp), "utf8");
+    } else if (ext === ".webmanifest" || file.endsWith("manifest.json")) {
+      const raw = fs.readFileSync(file, "utf8");
+      fs.writeFileSync(file, stampManifest(raw, stamp), "utf8");
+    }
+  }
+  if (writeMeta) {
+    const meta = {
+      stamp,
+      stampMode: cfg.stampMode || "query",
+      builtAt: new Date().toISOString(),
+      target: path.relative(root, targetDir),
+      docsOnly: true,
+    };
+    fs.writeFileSync(
+      path.join(targetDir, "build-meta.json"),
+      JSON.stringify(meta, null, 2) + "\n",
+      "utf8"
+    );
+  }
 }
 
 function stampCss(css, stamp) {
@@ -154,6 +205,19 @@ function renameForFilenameMode(filePath, stamp) {
 
 function main() {
   const stamp = stampNow();
+
+  if (docsOnly) {
+    const docsDir = path.join(root, "docs");
+    if (!fs.existsSync(docsDir)) {
+      console.error("[build] docs/ 不存在");
+      process.exit(1);
+    }
+    stampTree(docsDir, stamp, { writeMeta: true });
+    console.log(`[build] docs stamped  stamp=${stamp}  mode=${cfg.stampMode || "query"}`);
+    console.log(`[build] meta docs/build-meta.json`);
+    return;
+  }
+
   rmrf(outDir);
   ensureDir(outDir);
 
@@ -187,16 +251,7 @@ function main() {
     }
   }
 
-  for (const file of walk(outDir)) {
-    const ext = path.extname(file).toLowerCase();
-    if (ext === ".html") {
-      const html = fs.readFileSync(file, "utf8");
-      fs.writeFileSync(file, stampHtml(html, stamp), "utf8");
-    } else if (ext === ".css") {
-      const css = fs.readFileSync(file, "utf8");
-      fs.writeFileSync(file, stampCss(css, stamp), "utf8");
-    }
-  }
+  stampTree(outDir, stamp, { writeMeta: false });
 
   const meta = {
     stamp,

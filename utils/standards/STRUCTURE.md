@@ -11,10 +11,11 @@
   config/                 # switches / colors / build / locales
   utils/                  # AI、skills、format、neverfogetlog、runtime、standards
   scripts/                # serve / new-page / build / gen-style-prompt
-  projects/               # 【纯净模版壳】示例文案可替换；不是本仓库营销站
+  projects/               # 【纯净模版壳】示例文案可替换
+    marketing/            # 内容推广介绍页（浅/深主题；任意内容推广用此）
     promotion/
     portal/
-  docs/                   # 【介绍页】GitHub Pages 源；只介绍，不承载模版本体
+  docs/                   # 【本仓介绍页】GitHub Pages；与 marketing 同构，非通用模版真值
     index.html
   apps/                   # 【预留】框架应用（未启用前禁止往业务里塞框架入口）
     README.md
@@ -31,8 +32,9 @@
 | 区 | 角色 | 说明 |
 | --- | --- | --- |
 | 仓库本身 | 模版 | **`git clone` 即获取**；不必再维护 ZIP 下载包 |
-| `projects/` 等 | 纯净壳与工具 | 示例文案可替换，不写营销站文案 |
-| `docs/` | 介绍页 | 只说明是什么、如何 clone；参考 git-cockpit 的「站与产品分离」 |
+| `projects/marketing/` | 内容推广真值 | 推广任何内容直接改此壳（主题切换 + 驾驶舱版式） |
+| `projects/promotion|portal` | 下载壳 / 大厅壳 | 示例文案可替换 |
+| `docs/` | 本仓 Pages | 只介绍本仓库；能力跟 marketing 对齐，但不替代 marketing |
 
 ## 职责边界
 

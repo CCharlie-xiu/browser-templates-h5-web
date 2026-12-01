@@ -16,7 +16,7 @@ node scripts/serve.mjs
 ## 结构（保持清晰）
 
 ```text
-projects/   纯净壳（promotion / portal，示例可替换）
+projects/   纯净壳（marketing 内容推广 / promotion 下载 / portal 大厅）
 shared/     Token
 utils/      AI 标准 / neverfogetlog / build
 docs/       仅介绍页（Pages）

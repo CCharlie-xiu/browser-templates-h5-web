@@ -27,14 +27,16 @@
 | 标准语言目录 | config | `config/locales.catalog.json` |
 | **neverfogetlog 操作细节台账** | utils + 根文件 | `neverfogetlog.md` + `utils/neverfogetlog/*` |
 | 技能引用 | utils | `utils/skills` |
-| 格式搭建（promotion / portal） | utils | `utils/format` |
+| 格式搭建（marketing / promotion / portal） | utils | `utils/format`（marketing 以目录壳为准） |
+| 内容推广介绍页（浅/深主题） | projects | `projects/marketing/` |
 | 打包缓存戳（图/JS/CSS 统一时间戳） | scripts + config | `scripts/build.mjs` + `config/build.json` |
 | JS/CSS 压缩 | build | esbuild minify JS；CSS 保守压缩 |
 | 目录防串 / 框架预留 | 约定 | `utils/standards/STRUCTURE.md` + `apps/` |
 | 旧页面改造前置盘点 | utils/ai | `utils/ai/refactor-inventory.prompt.md` |
 
-## 两个项目怎么用
+## 三个项目怎么用
 
+- **marketing**：内容推广介绍页真值 → 驾驶舱版式 + 浅/深主题 → 替换文案/图即可；推广任何内容直接用此目录  
 - **promotion**：骨架首屏 → 单向「了解→下载」→ 行内校验 → 切换器 → 结论写入 neverfogetlog  
 - **portal**：大厅等高卡片 → 侧/底栏不横跳 → 模块单向进入 → 配置/决策进 neverfogetlog  
 
@@ -56,7 +58,7 @@
    不许另起 :root 主题
 
 3. 结构声明（scaffold）
-   project = promotion | portal
+   project = marketing | promotion | portal
    new-page 生成后 append type=scaffold
 
 4. 加载态先铺骨架（.sk* 对齐 --lh-*）

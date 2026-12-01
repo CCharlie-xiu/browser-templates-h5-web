@@ -10,13 +10,15 @@
 | 项 | 约定 |
 | --- | --- |
 | 构建入口 | `node scripts/build.mjs` → 产出 `dist/` |
-| 戳真值 | `dist/build-meta.json` 的 `stamp`（默认 `YYYYMMDDHHmmss`） |
+| Pages 介绍页 | `npm run stamp:docs`（`build.mjs --docs`）→ **原地**打戳 `docs/` |
+| 戳真值 | `dist/build-meta.json` 或 `docs/build-meta.json` 的 `stamp`（默认 `YYYYMMDDHHmmss`） |
 | 默认模式 | `query`：`file.css?v=<stamp>`（图 / JS / CSS / 字体同理） |
 | 可选模式 | `filename`：`file.<stamp>.css`（需改磁盘名） |
-| HTML | 重写 `src` / `href` / `srcset` / `poster` 中的本地资源 |
+| HTML | 重写 `src` / `href` / `srcset` / `poster` / 本地 `content`（og:image） |
 | CSS | 重写 `url(...)` 中的本地资源 |
-| JS | 默认 **压缩**（esbuild minify；无 esbuild 则原样拷贝并 warning） |
-| CSS | 可选压缩（去注释与多余空白的保守压缩；或 esbuild） |
+| webmanifest | 重写 `icons[].src` |
+| JS | 默认 **压缩**（esbuild minify；无 esbuild 则原样拷贝并 warning；`--docs` 不压缩） |
+| CSS | 可选压缩（去注释与多余空白的保守压缩；或 esbuild；`--docs` 不压缩） |
 
 ## 禁止
 
@@ -28,9 +30,10 @@
 
 ```text
 1. query neverfogetlog（看上次 stamp / test-url）
-2. node scripts/build.mjs
-3. 抽查 dist/**/index.html 是否含 ?v=<stamp>
-4. 部署 dist/（或 BT-Html 指到 dist）
+2. node scripts/build.mjs            # 业务壳 → dist/
+   或 npm run stamp:docs             # GitHub Pages docs/ 原地打戳
+3. 抽查 HTML / webmanifest 是否含 ?v=<stamp>
+4. 部署 dist/（或 push docs/ 给 Pages）
 5. append: type=config|test-url|change  tag=build  记下 stamp 与产物路径
 ```
 
