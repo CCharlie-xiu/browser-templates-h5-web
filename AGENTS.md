@@ -8,11 +8,12 @@
 
 | 项目 | 目录 | 用途 |
 | --- | --- | --- |
-| **promotion** | `projects/promotion/` | 推广页（含下载）· 静态主路径 |
-| **portal** | `projects/portal/` | 主应用大厅 · 静态壳 |
+| **promotion** | `projects/promotion/` | 纯净推广下载壳（示例文案可替换） |
+| **portal** | `projects/portal/` | 纯净大厅壳（示例文案可替换） |
 
-框架版预留：`apps/portal-web`、`apps/promotion-web`（**默认不装 Vue/React**）。  
-结构与防串：[`utils/standards/STRUCTURE.md`](./utils/standards/STRUCTURE.md)
+**模版保持纯净**：不要把本仓库营销文案写进 `projects/`。  
+下载站在 `docs/`（Pages），打 ZIP：`npm run pack`（不含 docs）。  
+框架预留：`apps/*`（默认不装 Vue/React）。见 [`STRUCTURE.md`](./utils/standards/STRUCTURE.md)
 
 完整映射与设计步骤：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)
 

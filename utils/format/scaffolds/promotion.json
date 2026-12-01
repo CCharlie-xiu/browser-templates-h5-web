@@ -3,23 +3,23 @@
   "project": "promotion",
   "skills": ["wuch-design-canvas", "ga4-analytics"],
   "meta": {
-    "title": "浏览器模版【h5，web】· 下载",
+    "title": "示例产品 · 推广下载",
     "lang": "zh-CN",
-    "description": "面向 AI 开发的 H5/Web 浏览器模版框架：promotion + portal、标准询问、neverfogetlog、打包防缓存"
+    "description": "纯净 promotion 模版：首屏 + 下载 + 卖点（请替换为你的产品文案）"
   },
-  "brand": "浏览器模版",
-  "lede": "全新 AI 协作框架：一套页面全面适配手机与桌面。含推广下载壳、大厅壳、Token、初始化必问、旧页盘点与发版打戳。",
-  "primaryCta": { "label": "获取仓库", "href": "#download" },
-  "secondaryCta": { "label": "查看大厅", "href": "../portal/" },
+  "brand": "示例产品",
+  "lede": "这是可替换的推广下载模版壳。手机与桌面同一页面，全面适配。",
+  "primaryCta": { "label": "立即下载", "href": "#download" },
+  "secondaryCta": { "label": "了解功能", "href": "#features" },
   "stores": [
-    { "label": "GitHub 仓库", "href": "https://github.com/CCharlie-xiu/browser-templates-h5-web" },
-    { "label": "ZIP 下载", "href": "https://github.com/CCharlie-xiu/browser-templates-h5-web/archive/refs/heads/main.zip" },
-    { "label": "门户预览", "href": "../portal/" }
+    { "label": "App Store", "href": "#" },
+    { "label": "Google Play", "href": "#" },
+    { "label": "官网安装包", "href": "#" }
   ],
   "points": [
-    { "title": "AI 先问再写", "body": "主题 / 字体 / 语言个数与清单 / 颜色；外援样式提示词一键生成。" },
-    { "title": "旧页先盘点", "body": "重构前置口诀：文件布局、数据状态、动效反馈摸清再改，少改崩。" },
-    { "title": "发版不脏缓存", "body": "图与 JS/CSS 统一时间戳；neverfogetlog 记下 git 看不到的细节。" }
+    { "title": "替换品牌", "body": "改 scaffold 里的 brand / lede / CTA 后重新 new-page。" },
+    { "title": "一套适配", "body": "不拆 h5/web 两套 HTML，断点在 shared 样式里。" },
+    { "title": "可接埋点", "body": "预留 @skill:ga4-analytics，按需接入。" }
   ],
-  "footer": "© 浏览器模版【h5，web】 · CCharlie-xiu"
+  "footer": "© 示例产品 · 请替换"
 }

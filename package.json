@@ -14,6 +14,7 @@
     "log:append": "node utils/neverfogetlog/append.mjs",
     "build": "node scripts/build.mjs",
     "serve:dist": "PORT=5189 DIST=1 node scripts/serve.mjs",
-    "prompt:style": "node scripts/gen-style-prompt.mjs"
+    "prompt:style": "node scripts/gen-style-prompt.mjs",
+    "pack": "node scripts/pack-template.mjs"
   }
 }

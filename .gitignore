@@ -2,6 +2,7 @@
 node_modules/
 dist/
 .dist/
+.pack-staging/
 prompts/*.filled.md
 *.log
 .env

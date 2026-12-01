@@ -11,18 +11,28 @@
   config/                 # switches / colors / build / locales
   utils/                  # AI、skills、format、neverfogetlog、runtime、standards
   scripts/                # serve / new-page / build / gen-style-prompt
-  projects/               # 静态可交付壳（当前主产物）
+  projects/               # 【纯净模版壳】示例文案可替换；不是本仓库营销站
     promotion/
     portal/
+  docs/                   # 【营销 / 下载站】GitHub Pages 源；与模版分离（参考 git-cockpit）
+    index.html
+    download/browser-templates-latest.zip
   apps/                   # 【预留】框架应用（未启用前禁止往业务里塞框架入口）
     README.md
-    portal-web/           # 预留：主应用（将来 Vite+Vue 或 Vite+React，二选一）
-    promotion-web/        # 预留：可选；多数情况 promotion 继续用 projects/ 静态
+    portal-web/
+    promotion-web/
   dist/                   # 构建产物（gitignore）；禁止当源码依赖
   prompts/                # 外援样式 filled 提示词（*.filled.md gitignore）
-  neverfogetlog.md        # 操作细节台账
+  neverfogetlog.md
   AGENTS.md
 ```
+
+## 纯净模版 vs 下载站
+
+| 区 | 角色 | 说明 |
+| --- | --- | --- |
+| `projects/` + `shared/` + `utils/` … | 用户下载的模版 | 保持可替换示例，不写死本产品营销文案 |
+| `docs/` | Pages 下载站 | 介绍与 ZIP/Clone；打包用 `npm run pack`，ZIP **不含** docs |
 
 ## 职责边界
 

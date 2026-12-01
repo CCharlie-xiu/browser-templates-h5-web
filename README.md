@@ -1,13 +1,20 @@
 # 浏览器模版【h5，web】
 
-两个浏览器项目模版，**各自一套页面、全面适配**手机与桌面：
+**纯净可下载模版**（用法类似 Vue / React 脚手架）：解压后替换示例文案即可。
 
-1. **promotion** — 推广页（含下载）· 静态主路径  
-2. **portal** — 主应用大厅 · 静态壳  
+营销与下载站在 `docs/`（GitHub Pages），**不污染** `projects/` 模版壳。
 
-框架区 `apps/` **仅预留**（默认不装 Vue/React）。防串约定见 `utils/standards/STRUCTURE.md`。
+## 下载
 
-## 快速开始
+- 站点：https://ccharlie-xiu.github.io/browser-templates-h5-web/
+- ZIP：站点内「下载模版」或仓库 `docs/download/browser-templates-latest.zip`
+- 仓库：https://github.com/CCharlie-xiu/browser-templates-h5-web
+
+```bash
+npm run pack   # 重新打纯净 ZIP（不含 docs）
+```
+
+## 模版内快速开始
 
 ```bash
 node scripts/new-page.mjs utils/format/scaffolds/promotion.json
@@ -15,27 +22,17 @@ node scripts/new-page.mjs utils/format/scaffolds/portal.json
 node scripts/serve.mjs
 ```
 
-- 本机推广：`http://127.0.0.1:5188/projects/promotion/`
-- 本机大厅：`http://127.0.0.1:5188/projects/portal/`
-- **GitHub Pages 下载页**：https://ccharlie-xiu.github.io/browser-templates-h5-web/
-- 仓库：https://github.com/CCharlie-xiu/browser-templates-h5-web
-
-经验与设计步骤：`utils/standards/EXPERIENCE.md`  
-结构防串：`utils/standards/STRUCTURE.md`  
-台账：`neverfogetlog.md` ← `npm run log:query` / `log:append`  
-打包防缓存：`npm run build` → `dist/`；`npm run serve:dist`  
-外援样式提示词：`npm run prompt:style -- --brand "产品名"`
+- 推广壳：`/projects/promotion/`（示例产品，可替换）
+- 大厅壳：`/projects/portal/`
 
 ## 结构
 
 ```text
-projects/promotion|portal   静态可交付（当前）
-apps/portal-web|…           框架预留（未启用）
-shared/                     Token 真值
-utils/                      AI / skills / format / neverfogetlog / standards
-config/                     switches / colors / build
-scripts/                    serve / build / style prompt
-dist/                       构建产物
+projects/     纯净模版壳（promotion / portal）
+shared/       Token 真值
+utils/        AI 标准 / neverfogetlog / build
+docs/         下载站（Pages）；与模版分离
+apps/         框架预留（默认不装）
 ```
 
-AI 入口：[`AGENTS.md`](./AGENTS.md)
+约定：`AGENTS.md` · `utils/standards/STRUCTURE.md`
