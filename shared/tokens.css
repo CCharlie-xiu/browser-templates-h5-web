@@ -36,7 +36,7 @@
   --bad-fg: #b3261e; --bad-bg: #fbf0ef; --bad-line: #f0cfcc;
   --info-fg: #2f4c7a; --info-bg: #eef2f8; --info-line: #ccd8e8;
 
-  /* —— 半透明边框（模拟物理边界）—— */
+  /* —— 半透明边框（物理边界：灰度+α，禁止死板纯色实线；见 utils/standards/BORDER.md）—— */
   --edge-hairline: rgba(23, 25, 29, 0.06);
   --edge-soft: rgba(23, 25, 29, 0.10);
   --edge-default: rgba(23, 25, 29, 0.14);

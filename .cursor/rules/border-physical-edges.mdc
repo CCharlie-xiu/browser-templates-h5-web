@@ -1,0 +1,8 @@
+---
+description: 边框用半透明灰度模拟物理边界；禁止纯色实线
+alwaysApply: true
+---
+
+# Border · 物理边界
+
+写 `border` / 分割线时：用 ink 灰度的半透明（`--edge-*` / `rgba`）模拟物理边缘与阴影，禁止死板纯色实线。详见 `utils/standards/BORDER.md`。

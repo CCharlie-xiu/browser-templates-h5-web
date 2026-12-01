@@ -1,5 +1,6 @@
 # neverfogetlog
 
+2026-12-01 | decision | [design] border 规范：灰度/半透明模拟物理边界，禁止死板纯色实线；任意项目强制；写入 BORDER.md + Cursor alwaysApply rule + design-baseline
 2026-12-01 | change | [docs] theme-toggle 去掉 border
 2026-12-01 | config | [build] build.projects 含 marketing；npm run stamp:docs 原地打戳 docs/
 2026-12-01 | decision | [template] 内容推广统一走 projects/marketing；docs 仅本仓 Pages，与 marketing 同构能力

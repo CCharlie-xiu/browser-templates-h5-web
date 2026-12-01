@@ -7,7 +7,7 @@
 | 经验点 | 进模版还是 utils | 落点 |
 | --- | --- | --- |
 | 语义化色彩 Token（双表面 / Ink / Pine / 状态三元组） | 模版真值 | `shared/tokens.css` |
-| 半透明边框模拟物理边界（禁止死板纯色实线） | 模版真值 | `--edge-*` |
+| 半透明边框模拟物理边界（禁止死板纯色实线；任意项目） | 规范 + Token | `BORDER.md` + `--edge-*` |
 | 控件等高 Equal Height | 模版真值 | `--control-h` + `.btn` / `.field .control` |
 | 等宽数字 tabular-nums（时间、1/0 不跳宽） | 模版真值 | `body` / `.num` / `time` |
 | 高精度骨架屏（行高块=--lh-*，图标圆=真实尺寸） | 模版组件 | `shared/patterns.css` `.sk*` |
