@@ -39,6 +39,7 @@
 | 内容推广介绍页（浅/深主题） | projects | `projects/marketing/` |
 | 打包缓存戳（图/JS/CSS 统一时间戳） | scripts + config | `scripts/build.mjs` + `config/build.json` |
 | JS/CSS 压缩 | build | esbuild minify JS；CSS 保守压缩 |
+| Vue 正式包版本泄露 scrub | Vite 插件 + 标准 | `SECURITY-BUILD.md` + `scripts/templates/vite-scrub-vue-version.plugin.mjs` |
 | 目录防串 / 框架预留 | 约定 | `utils/standards/STRUCTURE.md` + `apps/` |
 | 旧页面改造前置盘点 | utils/ai | `utils/ai/refactor-inventory.prompt.md` |
 

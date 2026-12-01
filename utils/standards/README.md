@@ -10,6 +10,7 @@
 | `DO-NOT.md` | 禁止项 |
 | `LOCALES.md` | 语言切换约定 |
 | `BUILD-CACHE.md` | 打包时间戳缓存 / JS 压缩 |
+| `SECURITY-BUILD.md` | 正式包安全：Vue 版本泄露 scrub（非 Server 头） |
 | `STRUCTURE.md` | 目录地图 / apps 预留 / 防串规则 |
 | `GIT-LOCAL.md` | 本机 push：代理 Empty reply → HTTP/1.1 |
 
