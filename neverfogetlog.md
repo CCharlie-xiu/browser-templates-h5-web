@@ -1,5 +1,6 @@
 # neverfogetlog
 
+2026-12-01 | change | [docs] theme-toggle 去掉 border
 2026-12-01 | config | [build] build.projects 含 marketing；npm run stamp:docs 原地打戳 docs/
 2026-12-01 | decision | [template] 内容推广统一走 projects/marketing；docs 仅本仓 Pages，与 marketing 同构能力
 2026-12-01 | change | [marketing] 新增 projects/marketing 内容推广模版：驾驶舱版式+浅/深主题；之后任意内容推广以此为真值
