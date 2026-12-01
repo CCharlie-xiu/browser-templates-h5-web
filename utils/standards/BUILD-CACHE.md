@@ -37,9 +37,16 @@
 5. append: type=config|test-url|change  tag=build  记下 stamp 与产物路径
 ```
 
+## Vue 正式包额外门禁
+
+启用 Vue/Vite 时必须剥离 JS 产物中的精确版本串（扫描「版本信息泄露」）。  
+见 [`SECURITY-BUILD.md`](./SECURITY-BUILD.md) + 插件片段 `scripts/templates/vite-scrub-vue-version.plugin.mjs`。  
+**不是**改 Server 响应头能解决的；残留应阻断构建。
+
 ## 经验摘要
 
 - **图与包一体打戳**：只戳 JS 不戳图，封面图仍会脏缓存。
 - **戳打在引用上**：源文件可保持稳定路径，便于比对；query 模式最省事。
 - **JS 先压再戳**：减小体积；压缩用 esbuild，避免手写正则误伤。
 - **meta 留档**：`build-meta.json` 方便回滚对照与 AI 查询。
+- **Vue 版本勿进响应体**：正式包 scrub + 打 zip 再验；部署新 hash 后复扫。

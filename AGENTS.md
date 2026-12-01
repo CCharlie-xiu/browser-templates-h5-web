@@ -77,6 +77,8 @@ npm run prompt:style -- --brand "产品名" --project both --category "品类" -
 | `neverfogetlog.md` | 操作细节台账 |
 | `config/*` | switches / colors / build |
 | `utils/standards/STRUCTURE.md` | 结构与防串 |
+| `utils/standards/SECURITY-BUILD.md` | 正式包安全（含 Vue 版本泄露 scrub） |
+| `scripts/templates/vite-scrub-vue-version.plugin.mjs` | Vue/Vite 打包插件片段 |
 
 ## 流程缩略
 

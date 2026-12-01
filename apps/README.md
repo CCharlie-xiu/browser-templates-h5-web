@@ -16,6 +16,7 @@
 3. 本文件补上：栈、脚手架（如 Vite）、Node 版本  
 4. 工程内样式只引用 `../../shared/tokens.css`（或构建管线注入），禁止第二套主题  
 5. 读 `utils/standards/STRUCTURE.md` 防串规则  
+6. **若栈=Vue**：Vite 正式包必须接入 `scripts/templates/vite-scrub-vue-version.plugin.mjs`（剥离版本泄露；残留 fail）；细则 `utils/standards/SECURITY-BUILD.md`  
 
 ## 状态
 

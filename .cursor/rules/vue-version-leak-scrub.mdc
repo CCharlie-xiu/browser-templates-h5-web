@@ -1,0 +1,11 @@
+---
+description: Vue/Vite 正式包必须剥离版本信息泄露；残留阻断构建
+alwaysApply: true
+---
+
+# Vue 版本信息泄露（正式包强制）
+
+- 扫描命中的是 **JS 响应体**（如 `version="3.5.x"` / `Vue.js`），**不是** Server 响应头；改 nginx 头无效。
+- 启用 `apps/*` 的 Vue + Vite 时：必须接入 `scripts/templates/vite-scrub-vue-version.plugin.mjs`（或等价 scrub）；**残留则构建失败**。
+- 发版 / 打 zip 前再扫 `dist/assets/*.js`；不过则拒出包；部署新 hash 后再复扫。
+- 细则：`utils/standards/SECURITY-BUILD.md`

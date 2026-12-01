@@ -17,3 +17,4 @@
 - 在 `projects/` 与 `apps/` 之间混放静态壳与框架工程
 - 未确认栈就在 `apps/` 安装 Vue/React，或 Vue+React 双栈并行
 - 框架应用另起第二套主题色（必须用 `shared/tokens.css`）
+- Vue 正式包产物残留精确版本串 / `"Vue.js"` 文案（须 scrub；见 `SECURITY-BUILD.md`；改 Server 头无效）

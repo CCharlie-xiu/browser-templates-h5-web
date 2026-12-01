@@ -1,5 +1,6 @@
 # neverfogetlog
 
+2026-12-01 | decision | [build] Vue 正式包版本泄露：SECURITY-BUILD + vite-scrub-vue-version.plugin；残留 fail；非 Server 头
 2026-12-01 | decision | [design] MANIFEST/全局规则并入旧页改造前置口诀：先盘点文件布局/数据状态/动效反馈，未盘点禁止改代码
 2026-12-01 | decision | [design] 写入 MANIFEST 纲领全文：骨架Shimmer/黄金分割/不横跳单向/行内校验/tabular-nums/半透明边/Token等高/动效从属/禁Arcbot与Bleeding/心智模型；全局 alwaysApply + EXPERIENCE 置顶
 2026-12-01 | decision | [design] border 规范：灰度/半透明模拟物理边界，禁止死板纯色实线；任意项目强制；写入 BORDER.md + Cursor alwaysApply rule + design-baseline
