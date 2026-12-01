@@ -1,5 +1,7 @@
 # neverfogetlog
 
+2026-12-01 | change | [github] 首次提交 321cf65 并 push main
+2026-12-01 | config | [github] 新仓 https://github.com/CCharlie-xiu/browser-templates-h5-web （private）；remote=origin main
 2026-12-01 | config | [colors] npm run prompt:style → prompts/style-brief.filled.md；外援 JSON 入库 project.colors.json
 2026-12-01 | change | [colors] 语言之后必问颜色；新增 scripts/templates/style-brief.prompt.md + gen-style-prompt.mjs；config/project.colors.json
 2026-12-01 | config | [build] build stampMode=query；minifyJs=true；minifyCss=true；serve:dist PORT=5189 DIST=1
