@@ -1,0 +1,22 @@
+# neverfogetlog
+
+2026-12-01 | config | [colors] npm run prompt:style → prompts/style-brief.filled.md；外援 JSON 入库 project.colors.json
+2026-12-01 | change | [colors] 语言之后必问颜色；新增 scripts/templates/style-brief.prompt.md + gen-style-prompt.mjs；config/project.colors.json
+2026-12-01 | config | [build] build stampMode=query；minifyJs=true；minifyCss=true；serve:dist PORT=5189 DIST=1
+2026-12-01 | change | [build] 新增 scripts/build.mjs：query 时间戳缓存戳（图/JS/CSS）+ JS esbuild 压缩 + CSS 压缩；配置 config/build.json；产物 dist/ + build-meta.json
+2026-12-01 | change | [examples] 删除 examples/（含 standards-lab）；预览仅 projects/promotion 与 projects/portal
+2026-12-01 | config | [neverfogetlog] 查询：node utils/neverfogetlog/query.mjs --type config,decision,ask ；写入：append.mjs --type … --tag … --
+2026-12-01 | change | [neverfogetlog] 纳入模版标准：utils/neverfogetlog（SCHEMA/append/query）；设计步骤第0/1/8步强制台账
+2026-12-01 | change | 主题/字体/语言纳入初始化必问：utils/ai/ask-checklist.md；真值 config/project.switches.json + locales.catalog.json；runtime 按配置渲染切换器
+2026-12-01 | config | 默认 locales=[zh-CN,en] defaultLocale=zh-CN；densities=comfortable,compact；fonts=ui,edit,mono；theme=light
+2026-12-01 | change | serve.mjs 目录请求自动回落 index.html（修复 /examples/standards-lab/ 404）
+2026-12-01 | change | 沉淀标准：utils/standards（EXPERIENCE/UX/MOTION/DO-NOT）+ shared/patterns.css（骨架/Shimmer/flow/field）+ utils/runtime/switches.mjs（密度/字体/语言）
+2026-12-01 | test-url | 规范展示 http://127.0.0.1:5188/examples/standards-lab/
+2026-12-01 | change | 项目模版改为两个：projects/promotion（推广含下载）、projects/portal（大厅主应用）；取消 download/landing 与 templates 目录
+2026-12-01 | test-url | promotion http://127.0.0.1:5188/projects/promotion/ ；portal http://127.0.0.1:5188/projects/portal/
+2026-12-01 | change | 纠正模型：取消 templates/h5|web 分拆；改为 templates/{kind} 单页 + shared 响应式全面适配（format browser-page@2）
+2026-12-01 | test-url | 本地预览 http://127.0.0.1:5188/templates/download/ 、/templates/landing/
+2026-12-01 | change | 新建项目「浏览器模版【h5，web】」：shared tokens + templates(h5/web) + utils(skills/format/ai)
+2026-12-01 | config | 本地预览 PORT=5188（scripts/serve.mjs，可用环境变量 PORT 覆盖）
+2026-12-01 | test-url | 本地预览 http://127.0.0.1:5188/ ；H5 /templates/h5/download/ ；Web /templates/web/download/
+2026-12-01 | change | 页面生成：node scripts/new-page.mjs <scaffold.json> ；技能解析：node utils/skills/resolve.mjs <id>

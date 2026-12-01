@@ -1,0 +1,17 @@
+{
+  "$comment": "AI 初始化经 ask-checklist 确认后改此文件；runtime 只读这里的枚举",
+  "theme": "light",
+  "densities": ["comfortable", "compact"],
+  "defaultDensity": "comfortable",
+  "fonts": ["ui", "edit", "mono"],
+  "defaultFont": "ui",
+  "locales": ["zh-CN", "en"],
+  "defaultLocale": "zh-CN",
+  "switcher": {
+    "theme": true,
+    "density": true,
+    "font": true,
+    "lang": true,
+    "placement": "top"
+  }
+}

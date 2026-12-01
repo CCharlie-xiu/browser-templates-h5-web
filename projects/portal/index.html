@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Portal 项目模版：主应用大厅与模块入口" />
+  <title>示例产品 · 大厅</title>
+  <!-- project: portal | skills: @skill:wuch-design-canvas @skill:ga4-analytics -->
+  <link rel="stylesheet" href="../../shared/tokens.css" />
+  <link rel="stylesheet" href="../../shared/base.css" />
+  <link rel="stylesheet" href="../../shared/components.css" />
+  <link rel="stylesheet" href="../../shared/patterns.css" />
+</head>
+<body>
+  <div class="page page--portal">
+    <header class="portal-topbar">
+      <div class="portal-topbar__brand">示例产品</div>
+      <div class="portal-topbar__meta">访客</div>
+    </header>
+    <div class="portal-shell">
+      <nav class="portal-nav" aria-label="主导航">
+        <a class="portal-nav__item is-active" href="#hall">大厅</a>
+        <a class="portal-nav__item" href="#work">工作台</a>
+        <a class="portal-nav__item" href="#inbox">消息</a>
+        <a class="portal-nav__item" href="#me">我的</a>
+      </nav>
+      <main class="portal-main" id="hall">
+        <div class="portal-main__head">
+          <h1>大厅</h1>
+          <p>进入主应用后的工作台入口。窄屏底栏，宽屏侧栏。</p>
+        </div>
+        <div class="hall-grid">
+        <a class="hall-card" href="#work">
+          <strong>新建任务</strong>
+          <span>从空白或模版开始</span>
+        </a>
+        <a class="hall-card" href="#recent">
+          <strong>最近项目</strong>
+          <span>继续未完成的工作</span>
+        </a>
+        <a class="hall-card" href="#assets">
+          <strong>资源库</strong>
+          <span>素材与文档</span>
+        </a>
+        <a class="hall-card" href="#team">
+          <strong>团队</strong>
+          <span>成员与权限</span>
+        </a>
+        <a class="hall-card" href="#me">
+          <strong>设置</strong>
+          <span>账号与偏好</span>
+        </a>
+        <a class="hall-card" href="#help">
+          <strong>帮助</strong>
+          <span>文档与支持</span>
+        </a>
+        </div>
+      </main>
+    </div>
+    <nav class="portal-tabbar" aria-label="底部导航">
+      <a class="portal-tabbar__item is-active" href="#hall">大厅</a>
+      <a class="portal-tabbar__item" href="#work">工作台</a>
+      <a class="portal-tabbar__item" href="#inbox">消息</a>
+      <a class="portal-tabbar__item" href="#me">我的</a>
+    </nav>
+  </div>
+</body>
+</html>

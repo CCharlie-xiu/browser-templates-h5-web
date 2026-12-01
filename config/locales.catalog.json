@@ -1,0 +1,14 @@
+{
+  "zh-CN": { "native": "简体中文", "english": "Chinese (Simplified)" },
+  "zh-TW": { "native": "繁體中文", "english": "Chinese (Traditional)" },
+  "en": { "native": "English", "english": "English" },
+  "ja": { "native": "日本語", "english": "Japanese" },
+  "ko": { "native": "한국어", "english": "Korean" },
+  "th": { "native": "ไทย", "english": "Thai" },
+  "vi": { "native": "Tiếng Việt", "english": "Vietnamese" },
+  "id": { "native": "Bahasa Indonesia", "english": "Indonesian" },
+  "ms": { "native": "Bahasa Melayu", "english": "Malay" },
+  "pt-BR": { "native": "Português (Brasil)", "english": "Portuguese (Brazil)" },
+  "es": { "native": "Español", "english": "Spanish" },
+  "ar": { "native": "العربية", "english": "Arabic", "rtl": true }
+}

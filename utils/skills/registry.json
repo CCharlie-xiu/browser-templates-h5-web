@@ -1,0 +1,79 @@
+{
+  "$schema": "./registry.schema.json",
+  "version": 1,
+  "description": "本仓库可引用的技能 / 能力登记。AI 用 resolve.mjs 解析，勿硬编码绝对路径到业务页。",
+  "skills": [
+    {
+      "id": "wuch-design-canvas",
+      "kind": "capability",
+      "source": "aoci-wuch",
+      "role": "设计锚点 / 风格画布取值",
+      "paths": {
+        "skill": "~/.agents/skills/wuch-design-canvas/SKILL.md",
+        "capability": "~/至关重要/capabilities/wuch-design-canvas/index.md",
+        "baseline": "~/至关重要/capabilities/wuch-design-canvas/design-baseline.md"
+      },
+      "remote": "https://raw.githubusercontent.com/CCharlie-xiu/aoci-wuch/main/capabilities/wuch-design-canvas/index.md"
+    },
+    {
+      "id": "flash-html",
+      "kind": "skill",
+      "source": "cursor-skills",
+      "role": "快速答页 / 汇报 HTML（非落地页主模版）",
+      "paths": {
+        "skill": "~/.cursor/skills/flash-html/SKILL.md",
+        "kit": "~/.cursor/skills/flash-html/templates/kit.css"
+      }
+    },
+    {
+      "id": "ga4-analytics",
+      "kind": "capability",
+      "source": "aoci-wuch",
+      "role": "H5/Web GA4 埋点接入",
+      "paths": {
+        "capability": "~/至关重要/capabilities/ga4-analytics/index.md",
+        "method": "~/至关重要/capabilities/ga4-analytics/method.md"
+      },
+      "remote": "https://raw.githubusercontent.com/CCharlie-xiu/aoci-wuch/main/capabilities/ga4-analytics/index.md"
+    },
+    {
+      "id": "ui-design-prompt",
+      "kind": "capability",
+      "source": "aoci-wuch",
+      "role": "确认风格后直出可运行界面（PRO）",
+      "paths": {
+        "capability": "~/.codex/skills/aoci-wuch/capabilities-unstable/ui-design-prompt/index.md"
+      },
+      "note": "PRO；常规落地页优先用本仓库 scaffold + shared tokens"
+    },
+    {
+      "id": "bt-html-deploy",
+      "kind": "skill",
+      "source": "cursor-skills",
+      "role": "宝塔静态 HTML 部署",
+      "paths": {
+        "skill": "~/.cursor/skills/BT-Html-Project-Deploy/SKILL.md"
+      }
+    },
+    {
+      "id": "frontend-design",
+      "kind": "skill",
+      "source": "agents-skills",
+      "role": "前端视觉方向约束（避免通用 AI 皮）",
+      "paths": {
+        "skill": "~/.agents/skills/frontend-design/SKILL.md"
+      }
+    },
+    {
+      "id": "aoci-wuch",
+      "kind": "skill",
+      "source": "codex-skills",
+      "role": "个人能力库入口：先读索引再按需打开能力",
+      "paths": {
+        "skill": "~/.codex/skills/aoci-wuch/SKILL.md",
+        "index": "~/至关重要/capabilities/index.md"
+      },
+      "remote": "https://raw.githubusercontent.com/CCharlie-xiu/aoci-wuch/main/capabilities/index.md"
+    }
+  ]
+}

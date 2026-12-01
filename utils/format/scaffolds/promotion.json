@@ -1,0 +1,25 @@
+{
+  "format": "browser-page@2",
+  "project": "promotion",
+  "skills": ["wuch-design-canvas", "ga4-analytics"],
+  "meta": {
+    "title": "示例产品 · 推广下载",
+    "lang": "zh-CN",
+    "description": "推广项目模版：首屏 + 下载 + 卖点，一套页面全面适配"
+  },
+  "brand": "示例产品",
+  "lede": "对外推广与下载入口。手机和桌面同一地址，自动适配。",
+  "primaryCta": { "label": "立即下载", "href": "#download" },
+  "secondaryCta": { "label": "了解功能", "href": "#features" },
+  "stores": [
+    { "label": "App Store", "href": "#" },
+    { "label": "Google Play", "href": "#" },
+    { "label": "官网安装包", "href": "#" }
+  ],
+  "points": [
+    { "title": "推广一体", "body": "落地与下载同属 promotion，不再拆成两个落地页项目。" },
+    { "title": "全面适配", "body": "一套 DOM + 响应式，不维护手机版/桌面版两套 HTML。" },
+    { "title": "可埋点", "body": "预留 @skill:ga4-analytics 接入位。" }
+  ],
+  "footer": "© 示例产品 · promotion"
+}

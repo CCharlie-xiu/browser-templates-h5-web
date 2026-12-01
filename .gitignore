@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+.dist/
+prompts/*.filled.md
+*.log
+.env
+.env.*

@@ -1,0 +1,130 @@
+/* 浏览器模版 · 唯一视觉 Token 源
+ * 对齐 wuch-design-canvas / flash-html kit · Light only
+ */
+:root {
+  /* —— 双表面 —— */
+  --surface-canvas: #fafbfc;
+  --surface-card: #ffffff;
+  --surface-sunken: #f4f5f6;
+  --surface-overlay: rgba(23, 25, 29, 0.40);
+
+  /* —— Ink —— */
+  --ink-0: #ffffff;
+  --ink-25: #fafbfc;
+  --ink-50: #f4f5f6;
+  --ink-100: #eef0f2;
+  --ink-200: #e6e8eb;
+  --ink-300: #d8dce1;
+  --ink-400: #a6adb8;
+  --ink-600: #646b75;
+  --ink-700: #4c525b;
+  --ink-900: #17191d;
+
+  /* —— Pine —— */
+  --pine-900: #223d36;
+  --pine-800: #16281f;
+  --pine-700: #2b5548;
+  --pine-600: #3a6355;
+  --pine-50: #edf2f0;
+  --pine-200: #ccd8d2;
+
+  --brand-blue: #3b93f0; /* 仅 logo */
+
+  /* —— 状态三元组 —— */
+  --ok-fg: #1f6b3f; --ok-bg: #eef5f1; --ok-line: #cfe0d6;
+  --warn-fg: #8a5a12; --warn-bg: #faf3e6; --warn-line: #e8d8b8;
+  --bad-fg: #b3261e; --bad-bg: #fbf0ef; --bad-line: #f0cfcc;
+  --info-fg: #2f4c7a; --info-bg: #eef2f8; --info-line: #ccd8e8;
+
+  /* —— 半透明边框（模拟物理边界）—— */
+  --edge-hairline: rgba(23, 25, 29, 0.06);
+  --edge-soft: rgba(23, 25, 29, 0.10);
+  --edge-default: rgba(23, 25, 29, 0.14);
+  --edge-strong: rgba(23, 25, 29, 0.22);
+  --edge-pine: rgba(34, 61, 54, 0.28);
+  --edge-focus: rgba(43, 85, 72, 0.45);
+
+  --e0: none;
+  --e1: 0 1px 2px rgba(23, 25, 29, 0.05);
+  --e2: 0 4px 12px -2px rgba(23, 25, 29, 0.09);
+  --e3: 0 16px 40px -12px rgba(23, 25, 29, 0.16);
+
+  /* —— 字体三声部 —— */
+  --font-ui: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-edit: "LXGW WenKai", "Songti SC", "Noto Serif SC", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* —— 行高真值（骨架与正文共用）—— */
+  --lh-body: 20.15px;
+  --lh-p: 21.60px;
+  --lh-k: 17.05px;
+  --lh-v: 21.70px;
+  --lh-title: 18.20px;
+  --lh-step-t: 17.55px;
+  --lh-step-b: 19.38px;
+  --lh-td: 20.15px;
+  --lh-pre: 18.75px;
+  --para-gap: 10px;
+  --stack-gap: 10px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-p: 13.5px;
+  --font-size-md: 14px;
+
+  /* —— 控件等高 —— */
+  --control-h: 44px;
+  --control-h-sm: 30px;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* —— 黄金分割 —— */
+  --phi: 1.618;
+
+  --motion-1: 140ms;
+  --motion-2: 180ms;
+  --motion-3: 280ms;
+  --motion-4: 320ms;
+  --press-dur: 60ms;
+  --motion-shift-y: 6px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-fade: ease;
+
+  --page-max-web: 1080px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* 主题：默认仅 light（深色默认皮禁止；AI 须经 ask-checklist 才可扩展） */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* 密度切换 */
+:root[data-density="compact"] {
+  --control-h: 36px;
+  --space-4: 12px;
+  --space-5: 16px;
+  --space-6: 24px;
+}
+
+/* 字体切换 */
+:root[data-font="edit"] {
+  --font-ui: var(--font-edit);
+}
+
+:root[data-font="mono"] {
+  --font-ui: var(--font-mono);
+}

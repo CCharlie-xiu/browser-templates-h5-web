@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="推广项目模版：首屏 + 下载 + 卖点，一套页面全面适配" />
+  <title>示例产品 · 推广下载</title>
+  <!-- project: promotion | skills: @skill:wuch-design-canvas @skill:ga4-analytics -->
+  <link rel="stylesheet" href="../../shared/tokens.css" />
+  <link rel="stylesheet" href="../../shared/base.css" />
+  <link rel="stylesheet" href="../../shared/components.css" />
+  <link rel="stylesheet" href="../../shared/patterns.css" />
+</head>
+<body>
+  <main class="page page--promotion">
+    <div class="hero">
+      <div class="hero__copy">
+        <span class="chip">promotion</span>
+        <h1 class="brand">示例产品</h1>
+        <p class="lede">对外推广与下载入口。手机和桌面同一地址，自动适配。</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#download">立即下载</a>
+          <a class="btn btn--ghost" href="#features">了解功能</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true"></div>
+    </div>
+    <section class="section" id="download">
+      <h2>下载</h2>
+      <div class="store-row">
+          <a class="btn btn--store" href="#">App Store</a>
+          <a class="btn btn--store" href="#">Google Play</a>
+          <a class="btn btn--store" href="#">官网安装包</a>
+      </div>
+    </section>
+    <section class="section" id="features">
+      <h2>亮点</h2>
+      <ul class="meta-list">
+          <li><strong>推广一体</strong><span>落地与下载同属 promotion，不再拆成两个落地页项目。</span></li>
+          <li><strong>全面适配</strong><span>一套 DOM + 响应式，不维护手机版/桌面版两套 HTML。</span></li>
+          <li><strong>可埋点</strong><span>预留 @skill:ga4-analytics 接入位。</span></li>
+      </ul>
+    </section>
+    <footer class="foot">© 示例产品 · promotion</footer>
+  </main>
+</body>
+</html>

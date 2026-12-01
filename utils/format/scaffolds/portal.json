@@ -1,0 +1,28 @@
+{
+  "format": "browser-page@2",
+  "project": "portal",
+  "skills": ["wuch-design-canvas", "ga4-analytics"],
+  "meta": {
+    "title": "示例产品 · 大厅",
+    "lang": "zh-CN",
+    "description": "Portal 项目模版：主应用大厅与模块入口"
+  },
+  "brand": "示例产品",
+  "userLabel": "访客",
+  "hallTitle": "大厅",
+  "lede": "进入主应用后的工作台入口。窄屏底栏，宽屏侧栏。",
+  "nav": [
+    { "label": "大厅", "href": "#hall" },
+    { "label": "工作台", "href": "#work" },
+    { "label": "消息", "href": "#inbox" },
+    { "label": "我的", "href": "#me" }
+  ],
+  "modules": [
+    { "title": "新建任务", "body": "从空白或模版开始", "href": "#work" },
+    { "title": "最近项目", "body": "继续未完成的工作", "href": "#recent" },
+    { "title": "资源库", "body": "素材与文档", "href": "#assets" },
+    { "title": "团队", "body": "成员与权限", "href": "#team" },
+    { "title": "设置", "body": "账号与偏好", "href": "#me" },
+    { "title": "帮助", "body": "文档与支持", "href": "#help" }
+  ]
+}

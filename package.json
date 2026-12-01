@@ -1,0 +1,19 @@
+{
+  "name": "browser-templates-h5-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "H5/Web 浏览器模版库：技能引用 + 格式脚手架（面向 AI 开发）",
+  "scripts": {
+    "new": "node scripts/new-page.mjs",
+    "serve": "node scripts/serve.mjs",
+    "skills": "node utils/skills/resolve.mjs --list",
+    "skills:check": "node utils/skills/resolve.mjs --check",
+    "gen:demo": "node scripts/new-page.mjs utils/format/scaffolds/promotion.json && node scripts/new-page.mjs utils/format/scaffolds/portal.json",
+    "log:query": "node utils/neverfogetlog/query.mjs",
+    "log:append": "node utils/neverfogetlog/append.mjs",
+    "build": "node scripts/build.mjs",
+    "serve:dist": "PORT=5189 DIST=1 node scripts/serve.mjs",
+    "prompt:style": "node scripts/gen-style-prompt.mjs"
+  }
+}

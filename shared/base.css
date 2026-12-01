@@ -1,0 +1,139 @@
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--font-ui);
+  color: var(--ink-900);
+  background: var(--surface-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+img, video { max-width: 100%; display: block; }
+
+a {
+  color: var(--pine-700);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+button, input, select, textarea { font: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--edge-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 一套页面：窄屏优先，宽屏增强 */
+.page {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  max-width: var(--page-max-web);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) calc(var(--space-7) + var(--safe-bottom));
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: var(--space-6) var(--space-5) var(--space-7);
+  }
+}
+
+.brand {
+  font-family: var(--font-edit);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: 0.01em;
+  margin: 0 0 var(--space-2);
+  color: var(--ink-900);
+}
+
+.lede {
+  margin: 0 0 var(--space-5);
+  color: var(--ink-700);
+  font-size: 0.95rem;
+  max-width: 36em;
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5) 0 var(--space-6);
+  align-items: center;
+}
+
+.hero__copy {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+
+.hero__visual {
+  width: 100%;
+  min-height: 200px;
+  border: 1px solid var(--edge-default);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(800px 320px at 0% 0%, var(--pine-50), transparent 55%),
+    var(--surface-card);
+  box-shadow: var(--e1);
+}
+
+@media (min-width: 840px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: var(--space-6);
+  }
+
+  .hero__visual {
+    min-height: 280px;
+  }
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.cta-row .btn {
+  flex: 1 1 140px;
+}
+
+@media (min-width: 640px) {
+  .cta-row .btn {
+    flex: 0 0 auto;
+    min-width: 140px;
+  }
+}
+
+.section {
+  padding: var(--space-5) 0;
+}
+
+.section h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.section p {
+  margin: 0;
+  color: var(--ink-700);
+}

@@ -1,0 +1,11 @@
+{
+  "$comment": "打包与缓存戳配置；AI/发版只改这里的枚举，不在页面手写戳",
+  "outDir": "dist",
+  "projects": ["promotion", "portal"],
+  "copy": ["shared", "config", "utils/runtime"],
+  "stampMode": "query",
+  "stamp": "time",
+  "minifyJs": true,
+  "minifyCss": true,
+  "extensions": [".js", ".mjs", ".css", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".woff", ".woff2", ".ttf", ".ico", ".mp4", ".webm"]
+}
