@@ -1,0 +1,13 @@
+{
+  "name": "浏览器模版【h5，web】",
+  "short_name": "浏览器模版",
+  "description": "H5 与 Web 同构 · AI 可持续浏览器模版",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f8f8",
+  "theme_color": "#223d36",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
