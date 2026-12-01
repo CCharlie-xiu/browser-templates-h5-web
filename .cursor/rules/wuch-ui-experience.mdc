@@ -1,0 +1,11 @@
+---
+description: 设计与交互纲领全文；步骤见 EXPERIENCE.md
+alwaysApply: true
+---
+
+# UI / UX 纲领
+
+完整原文：`utils/standards/MANIFEST.md`。  
+映射与**必须一致的设计步骤**：`utils/standards/EXPERIENCE.md`。
+
+加载：高精度骨架 + 行高/图标圆对齐 + Shimmer。布局：黄金分割 + 垂直居中。交互：不横跳、单向闭环、行内校验、渐进呈现。字体：tabular-nums（时间/1/0）。边框：半透明灰度。Token + 等高。动效表从属，禁 Arcbot，直接展示。禁 Content Bleeding。专注用户心智模型。

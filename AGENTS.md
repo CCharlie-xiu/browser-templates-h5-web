@@ -16,7 +16,8 @@
 `docs/` = 本仓 GitHub Pages 介绍（跟 marketing 同构能力）；**任意内容推广以 `projects/marketing/` 为真值**。  
 框架预留：`apps/*`（默认不装 Vue/React）。见 [`STRUCTURE.md`](./utils/standards/STRUCTURE.md)
 
-完整映射与设计步骤：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)
+设计纲领原文：[`utils/standards/MANIFEST.md`](./utils/standards/MANIFEST.md)  
+完整映射与**必须一致的设计步骤**：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)
 
 ## 开场
 
