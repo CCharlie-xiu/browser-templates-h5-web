@@ -12,5 +12,6 @@ globs:
 外援样式：`node scripts/gen-style-prompt.mjs` → filled MD 给其他 AI → JSON 入 `config/project.colors.json`。
 
 防串：`projects/` 静态壳；`apps/` 框架预留；未确认唯一栈（Vue 或 React）禁止在 apps 装依赖；Token 只认 `shared/`。
+旧页改造：先执行 `utils/ai/refactor-inventory.prompt.md` 盘点，未盘点禁止改代码。
 交流结论写 neverfogetlog。
 本机 push：`git -c http.version=HTTP/1.1 push`（见 `utils/standards/GIT-LOCAL.md`）。

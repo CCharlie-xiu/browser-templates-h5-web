@@ -7,6 +7,11 @@ node utils/neverfogetlog/query.mjs --latest 40
 node utils/neverfogetlog/query.mjs --type config,decision,ask,test-url
 ```
 
+## 旧页面改造（必要前置）
+
+优化/重构**已有页**时：先发 / 先执行 `utils/ai/refactor-inventory.prompt.md` 的盘点提示词，**未盘点清楚禁止改代码**。  
+新建页走 ask-checklist；旧页改造走 refactor-inventory。
+
 ## 初始化（挡板）
 
 1. 执行 `utils/ai/ask-checklist.md`

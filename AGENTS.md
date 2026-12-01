@@ -29,6 +29,11 @@ node utils/neverfogetlog/query.mjs --type config,decision,ask,test-url
 git -c http.version=HTTP/1.1 push
 ```
 
+## 旧页面改造（必要）
+
+优化现有页、不是从零新建时：先用 [`utils/ai/refactor-inventory.prompt.md`](./utils/ai/refactor-inventory.prompt.md) 做盘点，**先不改代码**。  
+盘点清：文件与布局、数据与状态约束、按钮/列表/切换/滚动的动效与反馈；用户再下改造指令。
+
 ## 强制：初始化先问
 
 未完成 [`utils/ai/ask-checklist.md`](./utils/ai/ask-checklist.md) 不得生成业务页。顺序：

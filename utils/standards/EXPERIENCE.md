@@ -31,6 +31,7 @@
 | 打包缓存戳（图/JS/CSS 统一时间戳） | scripts + config | `scripts/build.mjs` + `config/build.json` |
 | JS/CSS 压缩 | build | esbuild minify JS；CSS 保守压缩 |
 | 目录防串 / 框架预留 | 约定 | `utils/standards/STRUCTURE.md` + `apps/` |
+| 旧页面改造前置盘点 | utils/ai | `utils/ai/refactor-inventory.prompt.md` |
 
 ## 两个项目怎么用
 
@@ -85,5 +86,10 @@
     append decision tag=apps → 写 apps/README.md 状态
     只在 apps/portal-web 初始化；Token 仍引用 shared/
     禁止在 projects/ 混入框架入口
+
+12. 旧页面改造（非新建）—— 必要前置
+    先发 refactor-inventory.prompt.md 盘点提示词；禁止直接改代码
+    盘点：文件与布局 / 数据与状态 / 动效与反馈
+    用户下改造指令后再改；append tag=refactor
 ```
 
