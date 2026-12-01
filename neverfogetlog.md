@@ -1,5 +1,6 @@
 # neverfogetlog
 
+2026-12-01 | change | [docs] icon 改参考 Brew/NoneToRun：深色底+3D 浏览器窗+双端剪影+青绿流光；替换全套 favicon/apple/192/512
 2026-12-01 | change | [docs] 新增品牌 icon：favicon/16/32/180/192/512 + webmanifest；导航 brand-icon 使用 icon-32
 2026-12-01 | change | [docs] docs/assets 新增 hero-dual-viewport、feature-ai-structure、feature-refactor-pack
 2026-12-01 | edit | [docs] 重做介绍页卖点：H5+Web同构、易重构、AI全面支持、开放约束结构、埋点与打包；版式对齐git驾驶舱；生成科技感hero/结构图；动效按迪士尼原则（预备/缓入缓出/跟随）
