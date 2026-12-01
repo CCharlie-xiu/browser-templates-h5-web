@@ -1,5 +1,7 @@
 # neverfogetlog
 
+2026-12-01 | change | [docs] 简化 docs：去掉 download ZIP 与 pack-template；CTA 改为 GitHub / clone
+2026-12-01 | decision | [docs] 介绍页只需说明 + git clone；不做 ZIP 分发；模版=仓库本身，docs 与 projects 逻辑分离
 2026-12-01 | decision | [template] 模版纯净 vs 下载站分离：用户下载像 Vue/React 脚手架；站点只负责介绍与获取
 2026-12-01 | prod-url | [pages] Pages 源改为 /docs → https://ccharlie-xiu.github.io/browser-templates-h5-web/ ；下载 ZIP docs/download/browser-templates-latest.zip
 2026-12-01 | change | [docs] 纠正：projects 恢复纯净示例壳；营销/下载站独立 docs/（对齐 git-cockpit）；删除根 index 污染；npm run pack 产出纯净 ZIP

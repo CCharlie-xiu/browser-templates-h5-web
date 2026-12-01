@@ -11,8 +11,8 @@
 | **promotion** | `projects/promotion/` | 纯净推广下载壳（示例文案可替换） |
 | **portal** | `projects/portal/` | 纯净大厅壳（示例文案可替换） |
 
-**模版保持纯净**：不要把本仓库营销文案写进 `projects/`。  
-下载站在 `docs/`（Pages），打 ZIP：`npm run pack`（不含 docs）。  
+**模版 = 仓库本身**：用户 `git clone` 即可，不必再做 ZIP 分发。  
+`docs/` 只做介绍页（Pages），不要把营销文案写进 `projects/`。  
 框架预留：`apps/*`（默认不装 Vue/React）。见 [`STRUCTURE.md`](./utils/standards/STRUCTURE.md)
 
 完整映射与设计步骤：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)

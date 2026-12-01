@@ -14,9 +14,8 @@
   projects/               # 【纯净模版壳】示例文案可替换；不是本仓库营销站
     promotion/
     portal/
-  docs/                   # 【营销 / 下载站】GitHub Pages 源；与模版分离（参考 git-cockpit）
+  docs/                   # 【介绍页】GitHub Pages 源；只介绍，不承载模版本体
     index.html
-    download/browser-templates-latest.zip
   apps/                   # 【预留】框架应用（未启用前禁止往业务里塞框架入口）
     README.md
     portal-web/
@@ -27,12 +26,13 @@
   AGENTS.md
 ```
 
-## 纯净模版 vs 下载站
+## 逻辑（保持清晰）
 
 | 区 | 角色 | 说明 |
 | --- | --- | --- |
-| `projects/` + `shared/` + `utils/` … | 用户下载的模版 | 保持可替换示例，不写死本产品营销文案 |
-| `docs/` | Pages 下载站 | 介绍与 ZIP/Clone；打包用 `npm run pack`，ZIP **不含** docs |
+| 仓库本身 | 模版 | **`git clone` 即获取**；不必再维护 ZIP 下载包 |
+| `projects/` 等 | 纯净壳与工具 | 示例文案可替换，不写营销站文案 |
+| `docs/` | 介绍页 | 只说明是什么、如何 clone；参考 git-cockpit 的「站与产品分离」 |
 
 ## 职责边界
 
