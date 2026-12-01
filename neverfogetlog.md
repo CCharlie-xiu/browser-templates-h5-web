@@ -1,5 +1,8 @@
 # neverfogetlog
 
+2026-12-01 | config | [github] visibility=public；Pages source=main path=/
+2026-12-01 | prod-url | [pages] GitHub Pages https://ccharlie-xiu.github.io/browser-templates-h5-web/ （main /）
+2026-12-01 | change | [promotion] 根 index.html 落地框架下载页；promotion scaffold 对齐 GitHub/ZIP/portal；仓库改 PUBLIC
 2026-12-01 | change | [refactor] 纳入旧页面改造前置口诀：utils/ai/refactor-inventory.prompt.md；重构前先盘点文件/布局、数据状态、动效反馈，禁止直接改代码
 2026-12-01 | talk | [git] 每次本机 push 先按 HTTP/1.1，避免代理空回复踩坑
 2026-12-01 | config | [git] 本机 HTTP 代理会导致 git push fatal Empty reply from server；换用 HTTP/1.1：git -c http.version=HTTP/1.1 push（或 git config --global http.version HTTP/1.1）

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-density="comfortable" data-font="ui" data-lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="面向 AI 开发的 H5/Web 浏览器模版框架：promotion + portal、标准询问、neverfogetlog、打包防缓存" />
+  <meta property="og:title" content="浏览器模版【h5，web】" />
+  <meta property="og:description" content="全新 AI 协作框架 · 推广下载与大厅双模版 · 全面适配" />
+  <title>浏览器模版【h5，web】· 下载</title>
+  <link rel="stylesheet" href="./shared/tokens.css" />
+  <link rel="stylesheet" href="./shared/base.css" />
+  <link rel="stylesheet" href="./shared/components.css" />
+  <link rel="stylesheet" href="./shared/patterns.css" />
+  <style>
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .topbar__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .topbar__links a { color: var(--ink-700); text-decoration: none; }
+    .topbar__links a:hover { color: var(--pine-700); }
+    .hero__visual-inner {
+      padding: 20px;
+      height: 100%;
+      min-height: 200px;
+      display: grid;
+      align-content: center;
+      gap: 12px;
+    }
+    .code-line {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-700);
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--edge-default);
+      background: var(--surface-sunken);
+      overflow: auto;
+    }
+    .clone-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .clone-row input {
+      flex: 1 1 220px;
+      min-height: var(--control-h);
+      padding: 0 12px;
+      border: 1px solid var(--edge-default);
+      border-radius: var(--radius-md);
+      background: var(--surface-card);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body>
+  <main class="page page--promotion no-bleed">
+    <div class="topbar">
+      <span class="chip">AI Framework</span>
+      <nav class="topbar__links" aria-label="站内">
+        <a href="./projects/portal/">Portal 大厅</a>
+        <a href="./AGENTS.md">AGENTS</a>
+        <a href="https://github.com/CCharlie-xiu/browser-templates-h5-web">GitHub</a>
+      </nav>
+    </div>
+    <div id="switches" class="toolbar-switches" aria-label="theme font lang"></div>
+
+    <div class="hero golden">
+      <div class="hero__copy">
+        <h1 class="brand">浏览器模版</h1>
+        <p class="lede">全新 AI 协作框架。一套页面全面适配手机与桌面：推广下载壳、大厅壳、Token 真值、初始化必问、旧页盘点与发版打戳——给 AI 用的标准跑道。</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#download">获取仓库</a>
+          <a class="btn btn--ghost" href="./projects/portal/">查看大厅</a>
+        </div>
+      </div>
+      <div class="hero__visual no-bleed" aria-hidden="true">
+        <div class="hero__visual-inner">
+          <div class="sk-row" style="border:0;padding:0">
+            <div class="sk sk-circle" data-size="lg"></div>
+            <div style="flex:1">
+              <div class="sk sk-text" data-lh="title" style="width:48%"></div>
+              <div class="sk sk-text" data-lh="p" style="width:92%"></div>
+              <div class="sk sk-text" data-lh="p" style="width:72%"></div>
+            </div>
+          </div>
+          <div class="code-line">npm run build · stamp ?v=time</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="download">
+      <h2>下载 / 获取</h2>
+      <p class="lede" style="margin-bottom:16px">公开仓库，Clone 或 ZIP 即可用。本页即 promotion 下载模版落地。</p>
+      <div class="store-row">
+        <a class="btn btn--store" href="https://github.com/CCharlie-xiu/browser-templates-h5-web">GitHub 仓库</a>
+        <a class="btn btn--store" href="https://github.com/CCharlie-xiu/browser-templates-h5-web/archive/refs/heads/main.zip">ZIP 下载</a>
+        <a class="btn btn--store" href="./projects/portal/">门户预览</a>
+      </div>
+      <div class="clone-row">
+        <input id="cloneUrl" readonly value="git clone https://github.com/CCharlie-xiu/browser-templates-h5-web.git" aria-label="clone command" />
+        <button type="button" class="btn btn--primary" id="copyClone">复制</button>
+      </div>
+      <p class="hint" id="copyHint" style="margin-top:8px;font-size:12px;color:var(--ink-600);min-height:17px"></p>
+    </section>
+
+    <section class="section" id="flow">
+      <h2>单向上手</h2>
+      <ol class="flow">
+        <li data-state="done">
+          <div class="fnode">1</div>
+          <div><div class="ftitle">Clone 仓库</div><div class="fbody">拿到 promotion / portal 与 utils 标准</div></div>
+        </li>
+        <li data-state="current">
+          <div class="fnode">2</div>
+          <div><div class="ftitle">按 ask-checklist 询问</div><div class="fbody">语言个数与清单 → 颜色 → 可选外援样式 MD</div></div>
+        </li>
+        <li>
+          <div class="fnode">3</div>
+          <div><div class="ftitle">scaffold → build 打戳</div><div class="fbody">发版带 ?v=时间戳，结论写入 neverfogetlog</div></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="features">
+      <h2>框架亮点</h2>
+      <ul class="meta-list">
+        <li><strong>AI 先问再写</strong><span>主题 / 字体 / 语言 / 颜色；禁止未确认就生成业务页。</span></li>
+        <li><strong>旧页先盘点</strong><span>文件布局、数据状态、动效反馈摸清再改，少改崩。</span></li>
+        <li><strong>静态与框架防串</strong><span>projects 静态壳；apps 预留唯一栈，Token 只认 shared。</span></li>
+      </ul>
+    </section>
+
+    <footer class="foot">
+      © 浏览器模版【h5，web】 ·
+      <a href="https://github.com/CCharlie-xiu/browser-templates-h5-web">CCharlie-xiu/browser-templates-h5-web</a>
+    </footer>
+  </main>
+
+  <script type="module">
+    import { initSwitches } from "./utils/runtime/switches.mjs";
+    await initSwitches(document.getElementById("switches"));
+
+    const btn = document.getElementById("copyClone");
+    const input = document.getElementById("cloneUrl");
+    const hint = document.getElementById("copyHint");
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(input.value);
+        hint.textContent = "已复制 clone 命令";
+        hint.style.color = "var(--ok-fg)";
+      } catch {
+        input.select();
+        hint.textContent = "请手动复制输入框内容";
+        hint.style.color = "var(--warn-fg)";
+      }
+    });
+  </script>
+</body>
+</html>

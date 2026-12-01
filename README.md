@@ -15,8 +15,10 @@ node scripts/new-page.mjs utils/format/scaffolds/portal.json
 node scripts/serve.mjs
 ```
 
-- 推广：`http://127.0.0.1:5188/projects/promotion/`
-- 大厅：`http://127.0.0.1:5188/projects/portal/`
+- 本机推广：`http://127.0.0.1:5188/projects/promotion/`
+- 本机大厅：`http://127.0.0.1:5188/projects/portal/`
+- **GitHub Pages 下载页**：https://ccharlie-xiu.github.io/browser-templates-h5-web/
+- 仓库：https://github.com/CCharlie-xiu/browser-templates-h5-web
 
 经验与设计步骤：`utils/standards/EXPERIENCE.md`  
 结构防串：`utils/standards/STRUCTURE.md`  
