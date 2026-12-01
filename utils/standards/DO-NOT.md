@@ -11,6 +11,7 @@
 - 逼用户走回头路（破坏单向闭环）
 - Arcbot 中间层或「先表演再给结果」的假加载；不为动而动的装饰动效
 - 跳过设计步骤（须与 `EXPERIENCE.md` 完全一致）
+- 旧页改造未盘点就改代码（须先走 `refactor-inventory.prompt.md` / `MANIFEST.md` 口诀）
 - 为手机/桌面复制两套 HTML
 - 把 download / landing 再拆成第三、第四项目（下载归 promotion；内容推广归 marketing）
 - 在 `projects/` 与 `apps/` 之间混放静态壳与框架工程

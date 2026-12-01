@@ -9,3 +9,5 @@ alwaysApply: true
 映射与**必须一致的设计步骤**：`utils/standards/EXPERIENCE.md`。
 
 加载：高精度骨架 + 行高/图标圆对齐 + Shimmer。布局：黄金分割 + 垂直居中。交互：不横跳、单向闭环、行内校验、渐进呈现。字体：tabular-nums（时间/1/0）。边框：半透明灰度。Token + 等高。动效表从属，禁 Arcbot，直接展示。禁 Content Bleeding。专注用户心智模型。
+
+旧页改造：先盘点（文件/布局、数据状态、动效反馈），未盘点禁止改代码。口诀：`utils/ai/refactor-inventory.prompt.md` / `MANIFEST.md`。
