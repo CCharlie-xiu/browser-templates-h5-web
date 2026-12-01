@@ -1,5 +1,9 @@
 # neverfogetlog
 
+2026-12-01 | talk | [git] 每次本机 push 先按 HTTP/1.1，避免代理空回复踩坑
+2026-12-01 | config | [git] 本机 HTTP 代理会导致 git push fatal Empty reply from server；换用 HTTP/1.1：git -c http.version=HTTP/1.1 push（或 git config --global http.version HTTP/1.1）
+2026-12-01 | decision | [apps] framework=none；portal-web=reserved；promotion-web=reserved；栈待用户确认后再启用
+2026-12-01 | change | [structure] 写入 STRUCTURE.md + apps/ 预留（portal-web、promotion-web）；防串：projects静态 vs apps框架；未定栈不装 Vue/React
 2026-12-01 | change | [github] 首次提交 321cf65 并 push main
 2026-12-01 | config | [github] 新仓 https://github.com/CCharlie-xiu/browser-templates-h5-web （private）；remote=origin main
 2026-12-01 | config | [colors] npm run prompt:style → prompts/style-brief.filled.md；外援 JSON 入库 project.colors.json

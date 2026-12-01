@@ -9,3 +9,6 @@
 - Arcbot 中间层或「先表演再给结果」的假加载
 - 为手机/桌面复制两套 HTML
 - 把 download / landing 再拆成第三、第四项目（下载归 promotion）
+- 在 `projects/` 与 `apps/` 之间混放静态壳与框架工程
+- 未确认栈就在 `apps/` 安装 Vue/React，或 Vue+React 双栈并行
+- 框架应用另起第二套主题色（必须用 `shared/tokens.css`）

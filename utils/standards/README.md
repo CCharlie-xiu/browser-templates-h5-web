@@ -8,6 +8,8 @@
 | `DO-NOT.md` | 禁止项 |
 | `LOCALES.md` | 语言切换约定 |
 | `BUILD-CACHE.md` | 打包时间戳缓存 / JS 压缩 |
+| `STRUCTURE.md` | 目录地图 / apps 预留 / 防串规则 |
+| `GIT-LOCAL.md` | 本机 push：代理 Empty reply → HTTP/1.1 |
 
 台账：`../neverfogetlog/` + 根目录 `neverfogetlog.md`  
 配套：`shared/patterns.css`、`utils/runtime/switches.mjs`

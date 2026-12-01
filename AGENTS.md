@@ -8,8 +8,11 @@
 
 | 项目 | 目录 | 用途 |
 | --- | --- | --- |
-| **promotion** | `projects/promotion/` | 推广页（含下载） |
-| **portal** | `projects/portal/` | 主应用大厅 |
+| **promotion** | `projects/promotion/` | 推广页（含下载）· 静态主路径 |
+| **portal** | `projects/portal/` | 主应用大厅 · 静态壳 |
+
+框架版预留：`apps/portal-web`、`apps/promotion-web`（**默认不装 Vue/React**）。  
+结构与防串：[`utils/standards/STRUCTURE.md`](./utils/standards/STRUCTURE.md)
 
 完整映射与设计步骤：[`utils/standards/EXPERIENCE.md`](./utils/standards/EXPERIENCE.md)
 
@@ -18,6 +21,12 @@
 ```bash
 node utils/neverfogetlog/query.mjs --latest 40
 node utils/neverfogetlog/query.mjs --type config,decision,ask,test-url
+```
+
+本机 `git push` 须用 HTTP/1.1（代理易 Empty reply）：见 [`utils/standards/GIT-LOCAL.md`](./utils/standards/GIT-LOCAL.md)。
+
+```bash
+git -c http.version=HTTP/1.1 push
 ```
 
 ## 强制：初始化先问
@@ -36,26 +45,35 @@ node utils/neverfogetlog/query.mjs --type config,decision,ask,test-url
 
 ```bash
 npm run prompt:style -- --brand "产品名" --project both --category "品类" --audience "人群"
-# 或: node scripts/gen-style-prompt.mjs --brand "…"
 ```
 
 - 模版：`scripts/templates/style-brief.prompt.md`  
-- 产出：`prompts/style-brief.filled.md`（把全文粘贴给其他 AI）  
+- 产出：`prompts/style-brief.filled.md`  
 - 回收 JSON → `config/project.colors.json`
+
+## 防串（框架预留）
+
+1. `projects/` = 静态壳；`apps/` = 将来框架工程——禁止混在同一目录  
+2. Token 只认 `shared/tokens.css`（+ colors 配置）——禁止第二套主题  
+3. portal 只选 **一个** 栈（Vue **或** React）；未确认前不要在 `apps/` 初始化工程  
+
+详见 `apps/README.md`。
 
 ## 目录要点
 
 | 路径 | 干什么 |
 | --- | --- |
+| `projects/*` | 当前静态可交付 |
+| `apps/*` | 框架预留（未启用） |
+| `shared/` | 设计真值 |
 | `neverfogetlog.md` | 操作细节台账 |
-| `config/project.switches.json` | 主题/字体/语言 |
-| `config/project.colors.json` | 颜色 Token 配置 |
-| `scripts/templates/style-brief.prompt.md` | 外援样式 MD 模版 |
-| `scripts/gen-style-prompt.mjs` | 生成 filled 提示词 |
+| `config/*` | switches / colors / build |
+| `utils/standards/STRUCTURE.md` | 结构与防串 |
 
 ## 流程缩略
 
 ```text
-query → ask（含语言→颜色）→ 可选 gen-style-prompt 外援
-→ 写 switches/colors + append → scaffold → 验收 → build 打戳
+query → ask（语言→颜色）→ 可选 style prompt
+→ 写 switches/colors + append → scaffold（projects）→ 验收 → build 打戳
+→ （仅当需要）确认唯一栈 → apps/portal-web 再启框架
 ```

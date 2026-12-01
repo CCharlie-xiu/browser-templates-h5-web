@@ -1,14 +1,16 @@
 ---
-description: 本仓库 AI 开发约束（ask含颜色 + 外援样式提示词 + neverfogetlog）
+description: 本仓库 AI 开发约束（结构防串 + ask + neverfogetlog）
 globs:
   - "**/*"
 ---
 
-先读 `AGENTS.md` 与 `utils/standards/EXPERIENCE.md`。
+先读 `AGENTS.md`、`utils/standards/EXPERIENCE.md`、`utils/standards/STRUCTURE.md`。
 
 开场查台账：`node utils/neverfogetlog/query.mjs --latest 40`
 
-初始化必问顺序：项目 → 主题 → 字体 → **语言（几个/哪些/默认）** → **颜色**。
-颜色若需外援：`node scripts/gen-style-prompt.mjs`，把 `prompts/style-brief.filled.md` 交给其他 AI；JSON 入 `config/project.colors.json`。
-模版：`scripts/templates/style-brief.prompt.md`。
-仅 promotion / portal；交流结论写 neverfogetlog。
+初始化必问：项目 → 主题 → 字体 → 语言（几个/哪些/默认）→ 颜色。
+外援样式：`node scripts/gen-style-prompt.mjs` → filled MD 给其他 AI → JSON 入 `config/project.colors.json`。
+
+防串：`projects/` 静态壳；`apps/` 框架预留；未确认唯一栈（Vue 或 React）禁止在 apps 装依赖；Token 只认 `shared/`。
+交流结论写 neverfogetlog。
+本机 push：`git -c http.version=HTTP/1.1 push`（见 `utils/standards/GIT-LOCAL.md`）。

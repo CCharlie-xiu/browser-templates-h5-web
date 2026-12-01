@@ -30,6 +30,7 @@
 | 格式搭建（promotion / portal） | utils | `utils/format` |
 | 打包缓存戳（图/JS/CSS 统一时间戳） | scripts + config | `scripts/build.mjs` + `config/build.json` |
 | JS/CSS 压缩 | build | esbuild minify JS；CSS 保守压缩 |
+| 目录防串 / 框架预留 | 约定 | `utils/standards/STRUCTURE.md` + `apps/` |
 
 ## 两个项目怎么用
 
@@ -78,5 +79,11 @@
     抽查 dist 内 HTML/CSS 引用含 ?v=<stamp>
     append type=config|change tag=build 记下 stamp
     规范：utils/standards/BUILD-CACHE.md
+
+11. （可选）启用框架 —— 仅 portal 有强需求时
+    先读 STRUCTURE.md；用户确认唯一栈 Vue|React
+    append decision tag=apps → 写 apps/README.md 状态
+    只在 apps/portal-web 初始化；Token 仍引用 shared/
+    禁止在 projects/ 混入框架入口
 ```
 
